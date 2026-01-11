@@ -39,4 +39,4 @@ gcc main.c -o pacman -lSDL2 -lSDL2_image -lSDL2_ttf -lSDL2_mixer -lm
 
 ## License
 
-This is an educational project.
+This project was developed for educational purposes only.
